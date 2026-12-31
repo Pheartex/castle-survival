@@ -14,7 +14,7 @@ An action RPG mixed with tower defence. You run around the battlefield yourself,
 |---|---|
 | ![An archer tower and the castle during wave 10](images/wave-10.jpg) | ![A frost tower freezing enemies, with touch controls on screen](images/frost-tower.jpg) |
 
-**Built with:** Unity 6 (URP), C#
+**Built with:** Unity 6 (URP), C#\
 **Status:** playable prototype, December 2026
 
 The source code is private. This page is here to show the project.
